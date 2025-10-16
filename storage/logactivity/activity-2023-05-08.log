@@ -1,0 +1,172 @@
+[2023-05-08 00:04:28] local.INFO: Logged in user [ Demo Herdman ] Immunization dashboard displayed  
+[2023-05-08 00:04:59] local.INFO: Logged in user [ Demo Herdman ] Serum main dashboard displayed  
+[2023-05-08 00:05:08] local.INFO: Logged in user [ Demo Herdman ] Serum Goat ID array processed   
+[2023-05-08 00:05:08] local.INFO: Logged in user [ Demo Herdman ] Details displayed for Serum ID 8  
+[2023-05-08 00:05:08] local.INFO: Logged in user [ Demo Herdman ] Serum main dashboard displayed  
+[2023-05-08 00:05:24] local.INFO: Logged in user [ Demo Herdman ] Serum Goat ID array processed   
+[2023-05-08 00:05:24] local.INFO: Logged in user [ Demo Herdman ] Details displayed for Serum ID 15  
+[2023-05-08 00:05:24] local.INFO: Logged in user [ Demo Herdman ] Serum main dashboard displayed  
+[2023-05-08 00:06:17] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 00:45:02] local.INFO: Logged in user [ Demo Herdman ] dashboard requested  
+[2023-05-08 01:59:21] local.INFO: Logged in user [ Demo Herdman ] dashboard requested  
+[2023-05-08 01:59:46] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 02:00:25] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 02:01:01] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 02:01:05] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 02:01:32] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 02:01:55] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 02:02:54] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 02:03:18] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 02:04:06] local.INFO: Logged in user [ Demo Herdman ] Fetched Herd info for ID 29  
+[2023-05-08 02:04:06] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 02:04:12] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 02:04:14] local.INFO: Logged in user [ Demo Herdman ] Fetched Herd info for ID 2  
+[2023-05-08 02:04:14] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 22:54:48] local.INFO: Logged in user [ Demo Herdman ] dashboard requested  
+[2023-05-08 22:58:53] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 22:59:05] local.INFO: Logged in user [ Demo Herdman ] Full Details for Serum Displayed  
+[2023-05-08 22:59:05] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 22:59:08] local.INFO: Logged in user [ Demo Herdman ] Titer Data Entry Form Reset  
+[2023-05-08 22:59:08] local.INFO: Logged in user [ Demo Herdman ] Serum Form Displayed  
+[2023-05-08 22:59:08] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 22:59:14] local.INFO: Logged in user [ Demo Herdman ] Serum Data Form Reset Done  
+[2023-05-08 22:59:14] local.INFO: Logged in user [ Demo Herdman ] Titer Form Displayed  
+[2023-05-08 22:59:14] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 22:59:21] local.INFO: Logged in user [ Demo Herdman ] Titer Data Entry Form Reset  
+[2023-05-08 22:59:21] local.INFO: Logged in user [ Demo Herdman ] Serum Form Displayed  
+[2023-05-08 22:59:21] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:00:59] local.INFO: Logged in user [ Demo Herdman ] Serum Data Form Reset Done  
+[2023-05-08 23:00:59] local.INFO: Logged in user [ Demo Herdman ] Titer Form Displayed  
+[2023-05-08 23:00:59] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:01:03] local.INFO: Logged in user [ Demo Herdman ] Titer Data Entry Form Reset  
+[2023-05-08 23:01:03] local.INFO: Logged in user [ Demo Herdman ] Serum Form Displayed  
+[2023-05-08 23:01:03] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:01:06] local.INFO: Logged in user [ Demo Herdman ] Serum Data Form Reset Done  
+[2023-05-08 23:01:06] local.INFO: Logged in user [ Demo Herdman ] Titer Form Displayed  
+[2023-05-08 23:01:06] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:03:50] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:03:53] local.INFO: Logged in user [ Demo Herdman ] Full Details for Serum Displayed  
+[2023-05-08 23:03:53] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:03:56] local.INFO: Logged in user [ Demo Herdman ] Titer Data Entry Form Reset  
+[2023-05-08 23:03:56] local.INFO: Logged in user [ Demo Herdman ] Serum Form Displayed  
+[2023-05-08 23:03:56] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:03:58] local.INFO: Logged in user [ Demo Herdman ] Serum Data Form Reset Done  
+[2023-05-08 23:03:58] local.INFO: Logged in user [ Demo Herdman ] Titer Form Displayed  
+[2023-05-08 23:03:58] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:04:00] local.INFO: Logged in user [ Demo Herdman ] Titer Data Entry Form Reset  
+[2023-05-08 23:04:00] local.INFO: Logged in user [ Demo Herdman ] Serum Form Displayed  
+[2023-05-08 23:04:00] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:04:03] local.INFO: Logged in user [ Demo Herdman ] Serum Data Form Reset Done  
+[2023-05-08 23:04:03] local.INFO: Logged in user [ Demo Herdman ] Titer Form Displayed  
+[2023-05-08 23:04:03] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:04:06] local.INFO: Logged in user [ Demo Herdman ] Titer Data Entry Form Reset  
+[2023-05-08 23:04:06] local.INFO: Logged in user [ Demo Herdman ] Serum Form Displayed  
+[2023-05-08 23:04:06] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:06:40] local.INFO: Logged in user [ Demo Herdman ] Serum Data Form Reset Done  
+[2023-05-08 23:06:40] local.INFO: Logged in user [ Demo Herdman ] Titer Form Displayed  
+[2023-05-08 23:06:41] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:07:38] local.INFO: Logged in user [ Demo Herdman ] Titer Data Entry Form Reset  
+[2023-05-08 23:07:38] local.INFO: Logged in user [ Demo Herdman ] Serum Form Displayed  
+[2023-05-08 23:07:38] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:18:28] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:18:33] local.INFO: Logged in user [ Demo Herdman ] Full Details for Serum Displayed  
+[2023-05-08 23:18:33] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:18:37] local.INFO: Logged in user [ Demo Herdman ] Titer Data Entry Form Reset  
+[2023-05-08 23:18:37] local.INFO: Logged in user [ Demo Herdman ] Serum Form Displayed  
+[2023-05-08 23:18:37] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:18:41] local.INFO: Logged in user [ Demo Herdman ] Serum Data Form Reset Done  
+[2023-05-08 23:18:41] local.INFO: Logged in user [ Demo Herdman ] Titer Form Displayed  
+[2023-05-08 23:18:41] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:18:43] local.INFO: Logged in user [ Demo Herdman ] Titer Data Entry Form Reset  
+[2023-05-08 23:18:43] local.INFO: Logged in user [ Demo Herdman ] Serum Form Displayed  
+[2023-05-08 23:18:43] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:24:19] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:24:24] local.INFO: Logged in user [ Demo Herdman ] Full Details for Serum Displayed  
+[2023-05-08 23:24:24] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:24:27] local.INFO: Logged in user [ Demo Herdman ] Titer Data Entry Form Reset  
+[2023-05-08 23:24:27] local.INFO: Logged in user [ Demo Herdman ] Serum Form Displayed  
+[2023-05-08 23:24:27] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:24:29] local.INFO: Logged in user [ Demo Herdman ] Serum Data Form Reset Done  
+[2023-05-08 23:24:29] local.INFO: Logged in user [ Demo Herdman ] Titer Form Displayed  
+[2023-05-08 23:24:29] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:24:32] local.INFO: Logged in user [ Demo Herdman ] Titer Data Entry Form Reset  
+[2023-05-08 23:24:32] local.INFO: Logged in user [ Demo Herdman ] Serum Form Displayed  
+[2023-05-08 23:24:32] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:27:17] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:27:25] local.INFO: Logged in user [ Demo Herdman ] Full Details for Serum Displayed  
+[2023-05-08 23:27:25] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:27:27] local.INFO: Logged in user [ Demo Herdman ] Titer Data Entry Form Reset  
+[2023-05-08 23:27:27] local.INFO: Logged in user [ Demo Herdman ] Serum Form Displayed  
+[2023-05-08 23:27:27] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:27:29] local.INFO: Logged in user [ Demo Herdman ] Serum Data Form Reset Done  
+[2023-05-08 23:27:29] local.INFO: Logged in user [ Demo Herdman ] Titer Form Displayed  
+[2023-05-08 23:27:29] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:27:31] local.INFO: Logged in user [ Demo Herdman ] Titer Data Entry Form Reset  
+[2023-05-08 23:27:31] local.INFO: Logged in user [ Demo Herdman ] Serum Form Displayed  
+[2023-05-08 23:27:31] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:27:37] local.INFO: Logged in user [ Demo Herdman ] Serum Data Form Reset Done  
+[2023-05-08 23:27:37] local.INFO: Logged in user [ Demo Herdman ] Titer Form Displayed  
+[2023-05-08 23:27:37] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:29:19] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:29:23] local.INFO: Logged in user [ Demo Herdman ] Full Details for Serum Displayed  
+[2023-05-08 23:29:23] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:29:25] local.INFO: Logged in user [ Demo Herdman ] Titer Data Entry Form Reset  
+[2023-05-08 23:29:25] local.INFO: Logged in user [ Demo Herdman ] Serum Form Displayed  
+[2023-05-08 23:29:26] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:29:28] local.INFO: Logged in user [ Demo Herdman ] Serum Data Form Reset Done  
+[2023-05-08 23:29:28] local.INFO: Logged in user [ Demo Herdman ] Titer Form Displayed  
+[2023-05-08 23:29:28] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:29:30] local.INFO: Logged in user [ Demo Herdman ] Titer Data Entry Form Reset  
+[2023-05-08 23:29:30] local.INFO: Logged in user [ Demo Herdman ] Serum Form Displayed  
+[2023-05-08 23:29:30] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:30:08] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:30:14] local.INFO: Logged in user [ Demo Herdman ] Full Details for Serum Displayed  
+[2023-05-08 23:30:14] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:30:17] local.INFO: Logged in user [ Demo Herdman ] Titer Data Entry Form Reset  
+[2023-05-08 23:30:17] local.INFO: Logged in user [ Demo Herdman ] Serum Form Displayed  
+[2023-05-08 23:30:17] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:30:19] local.INFO: Logged in user [ Demo Herdman ] Serum Data Form Reset Done  
+[2023-05-08 23:30:19] local.INFO: Logged in user [ Demo Herdman ] Titer Form Displayed  
+[2023-05-08 23:30:19] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:30:24] local.INFO: Logged in user [ Demo Herdman ] Titer Data Entry Form Reset  
+[2023-05-08 23:30:24] local.INFO: Logged in user [ Demo Herdman ] Serum Form Displayed  
+[2023-05-08 23:30:24] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:32:52] local.INFO: Logged in user [ Demo Herdman ] Serum Data Form Reset Done  
+[2023-05-08 23:32:52] local.INFO: Logged in user [ Demo Herdman ] Titer Form Displayed  
+[2023-05-08 23:32:52] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:33:20] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:33:25] local.INFO: Logged in user [ Demo Herdman ] Full Details for Serum Displayed  
+[2023-05-08 23:33:25] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:33:28] local.INFO: Logged in user [ Demo Herdman ] Serum Data Form Reset Done  
+[2023-05-08 23:33:28] local.INFO: Logged in user [ Demo Herdman ] Titer Form Displayed  
+[2023-05-08 23:33:28] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:33:31] local.INFO: Logged in user [ Demo Herdman ] Titer Data Entry Form Reset  
+[2023-05-08 23:33:31] local.INFO: Logged in user [ Demo Herdman ] Serum Form Displayed  
+[2023-05-08 23:33:31] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:33:43] local.INFO: Logged in user [ Demo Herdman ] Serum Data Form Reset Done  
+[2023-05-08 23:33:43] local.INFO: Logged in user [ Demo Herdman ] Titer Form Displayed  
+[2023-05-08 23:33:43] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:33:47] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:33:51] local.INFO: Logged in user [ Demo Herdman ] Full Details for Serum Displayed  
+[2023-05-08 23:33:51] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:33:53] local.INFO: Logged in user [ Demo Herdman ] Titer Data Entry Form Reset  
+[2023-05-08 23:33:53] local.INFO: Logged in user [ Demo Herdman ] Serum Form Displayed  
+[2023-05-08 23:33:53] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:45:56] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:46:01] local.INFO: Logged in user [ Demo Herdman ] Full Details for Serum Displayed  
+[2023-05-08 23:46:01] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:46:04] local.INFO: Logged in user [ Demo Herdman ] Titer Data Entry Form Reset  
+[2023-05-08 23:46:04] local.INFO: Logged in user [ Demo Herdman ] Serum Form Displayed  
+[2023-05-08 23:46:04] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:46:06] local.INFO: Logged in user [ Demo Herdman ] Serum Data Form Reset Done  
+[2023-05-08 23:46:06] local.INFO: Logged in user [ Demo Herdman ] Titer Form Displayed  
+[2023-05-08 23:46:06] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:46:09] local.INFO: Logged in user [ Demo Herdman ] Titer Data Entry Form Reset  
+[2023-05-08 23:46:09] local.INFO: Logged in user [ Demo Herdman ] Serum Form Displayed  
+[2023-05-08 23:46:09] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:48:25] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:48:31] local.INFO: Logged in user [ Demo Herdman ] Full Details for Serum Displayed  
+[2023-05-08 23:48:31] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
+[2023-05-08 23:48:35] local.INFO: Logged in user [ Demo Herdman ] Titer Data Entry Form Reset  
+[2023-05-08 23:48:35] local.INFO: Logged in user [ Demo Herdman ] Serum Form Displayed  
+[2023-05-08 23:48:35] local.INFO: Logged in user [ Demo Herdman ] herd dashboard displayed  
